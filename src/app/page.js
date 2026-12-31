@@ -67,10 +67,10 @@ export default function HomePage() {
         {/* Footer Action */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link
-            href="/"
+            href="/dashboard"
             className="px-6 py-2.5 rounded-lg bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition-colors"
           >
-            Dashboard Coming on Day 03
+            Open Dashboard
           </Link>
           <span className="text-xs text-slate-500">
             Built with Next.js App Router • JavaScript • Tailwind CSS
