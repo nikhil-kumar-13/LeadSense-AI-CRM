@@ -39,21 +39,21 @@ export default function Sidebar({ isOpen, onClose }) {
 
       {/* Sidebar drawer */}
       <aside
-        className={`fixed top-0 left-0 z-40 h-screen w-64 bg-slate-900 text-slate-100 flex flex-col transition-transform duration-200 ease-in-out lg:translate-x-0 lg:static lg:z-auto ${
+        className={`fixed top-0 left-0 z-40 h-screen w-64 bg-slate-950/80 backdrop-blur-xl text-slate-100 flex flex-col border-r border-cyan-500/15 transition-transform duration-200 ease-in-out lg:translate-x-0 lg:static lg:z-auto ${
           isOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
         {/* Brand header */}
-        <div className="h-16 px-5 flex items-center justify-between border-b border-slate-800">
+        <div className="h-16 px-5 flex items-center justify-between border-b border-slate-800/80">
           <Link
             href="/dashboard"
             className="flex items-center gap-2.5 font-bold text-lg tracking-tight"
           >
-            <span className="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center">
+            <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-purple-600 to-cyan-500 flex items-center justify-center shadow-lg shadow-purple-500/20">
               <Sparkles className="w-4 h-4 text-white" />
             </span>
             <span>
-              Lead<span className="text-indigo-400">Sense</span>
+              Lead<span className="text-cyan-400">Sense</span>
             </span>
           </Link>
 
@@ -79,10 +79,10 @@ export default function Sidebar({ isOpen, onClose }) {
                 key={item.href}
                 href={item.href}
                 onClick={onClose}
-                className={`flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                className={`flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm font-medium transition-all ${
                   isActive
-                    ? "bg-indigo-600 text-white shadow-sm"
-                    : "text-slate-300 hover:bg-slate-800 hover:text-white"
+                    ? "bg-gradient-to-r from-purple-600/90 to-cyan-600/90 text-white shadow-md shadow-cyan-500/15 border border-cyan-400/25"
+                    : "text-slate-300 hover:bg-slate-800/70 hover:text-cyan-300 border border-transparent"
                 }`}
               >
                 <Icon className="w-4 h-4 shrink-0" />

@@ -7,8 +7,8 @@ export default function CompaniesPage() {
         title="Companies"
         description="Organize business accounts, industries, and team contacts."
       />
-      <div className="bg-white border border-dashed border-slate-300 rounded-xl p-8 text-center">
-        <p className="text-sm text-slate-600">
+      <div className="glass-card rounded-xl p-8 text-center">
+        <p className="text-sm text-slate-300">
           The Companies module will be built on Days 09–10.
         </p>
       </div>

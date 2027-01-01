@@ -7,8 +7,8 @@ export default function LeadsPage() {
         title="Leads"
         description="Track potential customers, sources, budgets, and AI conversion scores."
       />
-      <div className="bg-white border border-dashed border-slate-300 rounded-xl p-8 text-center">
-        <p className="text-sm text-slate-600">
+      <div className="glass-card rounded-xl p-8 text-center">
+        <p className="text-sm text-slate-300">
           The Leads module will be built on Days 13–14, with AI lead scoring on Days 22–24.
         </p>
       </div>
